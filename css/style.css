@@ -1,0 +1,23 @@
+
+html,body {
+    background-color: #016134;
+    color: #f0f0f0;
+}
+
+
+header {
+    background-color: #333;
+    color: #f0f0f0;
+    padding: 15px;
+}
+
+.carta {
+    width: 120px;
+    position: relative;
+    margin-left: -75px;
+    left: 100px;
+}
+
+#turnoJugador, #turnoComputadora {
+    height: 210px;
+}
